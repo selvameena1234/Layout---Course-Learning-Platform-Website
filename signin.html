@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auth Modals - Webwave</title>
+    <link rel="stylesheet" href="signin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="modal-overlay" id="authModal">
+        <div class="circles-decor">
+            <span class="dot dot-1"></span>
+            <span class="dot dot-2"></span>
+            <span class="dot dot-3"></span>
+        </div>
+
+        <div class="modal-card">
+            <button class="close-icon"><i class="fa-solid fa-circle-xmark"></i></button>
+
+            <div class="modal-body">
+                <div class="illustration-side">
+                    <div class="hexagon-bg">
+                        <img src="https://via.placeholder.com/250x250/transparent/ffffff?text=User+Illustration" alt="Learning Illustration">
+                    </div>
+                </div>
+
+                <div class="form-side">
+                    
+                    <div class="login-view">
+                        <h2>Log in to continue your learning journey</h2>
+                        <form>
+                            <div class="field">
+                                <input type="email" placeholder="Enter email" required>
+                            </div>
+                            <button type="submit" class="btn-submit green-btn">
+                                <i class="fa-regular fa-envelope"></i> Continue With Mail
+                            </button>
+                        </form>
+                        <div class="auth-divider"><span>Other Log in Options</span></div>
+                        <div class="social-row">
+                            <button class="social-tile"><img src="https://www.gstatic.com/images/branding/product/1x/googleg_48dp.png" width="18" alt="Google"></button>
+                            <button class="social-tile"><i class="fa-brands fa-facebook-f" style="color: #1877F2;"></i></button>
+                            <button class="social-tile"><i class="fa-brands fa-apple"></i></button>
+                        </div>
+                        <p class="switch-text">Don't Have an account? <a href="#" onclick="toggleAuth()">Sign Up</a></p>
+                    </div>
+
+                    <div class="signup-view">
+                        <h2>Sign in to continue your learning journey</h2>
+                        <form>
+                            <div class="field">
+                                <label>First Name*</label>
+                                <input type="text" placeholder="Enter First Name" required>
+                            </div>
+                            <div class="field">
+                                <label>Last Name*</label>
+                                <input type="text" placeholder="Enter Last Name" required>
+                            </div>
+                            <div class="field">
+                                <label>Email*</label>
+                                <input type="email" placeholder="Enter email id" required>
+                            </div>
+                            <button type="submit" class="btn-submit green-btn signup-btn">Sign In</button>
+                        </form>
+                        <p class="switch-text">Already have an account? <a href="#" onclick="toggleAuth()">Log In</a></p>
+                        <div class="auth-divider"><span>Other Sign in Options</span></div>
+                        <div class="social-row">
+                            <button class="social-tile"><img src="https://www.gstatic.com/images/branding/product/1x/googleg_48dp.png" width="18" alt="Google"></button>
+                            <button class="social-tile"><i class="fa-brands fa-facebook-f" style="color: #1877F2;"></i></button>
+                            <button class="social-tile"><i class="fa-brands fa-apple"></i></button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleAuth() {
+            document.getElementById('authModal').classList.toggle('auth-mode-signup');
+        }
+    </script>
+</body>
+</html>

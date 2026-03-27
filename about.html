@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Webwave UI</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+}
+
+.navbar h2 {
+  color: green;
+}
+
+.nav-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.btn {
+  padding: 6px 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.login { background: #eee; }
+.signup { background: green; color: white; }
+
+/* HERO */
+.hero {
+  background: #1f7a3a;
+  color: white;
+  padding: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero img {
+  width: 180px;
+  border-radius: 10px;
+}
+
+/* NEWS BAR */
+.news {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  width: 300px;
+  margin: -20px auto;
+}
+
+/* SECTION */
+.section {
+  padding: 40px;
+  text-align: center;
+}
+
+.blue-box {
+  display: flex;
+  background: #0b5c8a;
+  color: white;
+  margin: 20px;
+}
+
+.blue-box img {
+  width: 250px;
+}
+
+.blue-box div {
+  padding: 20px;
+}
+
+/* STATS */
+.stats {
+  background: #1f7a3a;
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+/* STORY */
+.story {
+  background: #2ecc71;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.story img {
+  width: 120px;
+  margin: 10px;
+}
+
+/* FOOTER */
+.footer {
+  background: #1f7a3a;
+  color: white;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+}
+
+.footer h4 {
+  margin-bottom: 10px;
+}
+
+.footer p {
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="navbar">
+  <h2>Webwave</h2>
+  <div class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="about.html">About</a>
+  </div>
+  <div>
+    <button class="btn login">Log in</button>
+    <button class="btn signup">Sign up</button>
+  </div>
+</div>
+
+<div class="hero">
+  <div>
+    <h2>Welcome to where possibilities begin</h2>
+  </div>
+  <img src="https://via.placeholder.com/180">
+</div>
+
+<div class="news">Check Our Latest Company News!</div>
+
+<div class="section">
+  <h3>Skills are the key to unlocking potential</h3>
+  <p>Whether you want to learn a new skill or share what you know.</p>
+</div>
+
+<div class="blue-box">
+  <img src="https://via.placeholder.com/250">
+  <div>
+    <h3>Where it takes a village</h3>
+    <p>Community-driven learning impacting millions of learners.</p>
+  </div>
+</div>
+
+
+<div class="stats">
+  <h3>Creating impact around the world</h3>
+  <div class="stats-grid">
+    <div><h2>79M+</h2><p>Learners</p></div>
+    <div><h2>85K</h2><p>Instructors</p></div>
+    <div><h2>250K</h2><p>Courses</p></div>
+    <div><h2>1.8B</h2><p>Enrollments</p></div>
+    <div><h2>17K</h2><p>Customers</p></div>
+    <div><h2>75</h2><p>Languages</p></div>
+  </div>
+</div>
+
+
+<div class="story">
+  <div>
+    <h3>Our story</h3>
+    <p>
+      Courses was founded to transform lives through learning.
+      Today it connects learners worldwide.
+    </p>
+  </div>
+  <div>
+    <img src="https://via.placeholder.com/120">
+    <img src="https://via.placeholder.com/120">
+  </div>
+</div>
+
+<div class="footer">
+  <div>
+    <h4>About</h4>
+    <p>About us</p>
+    <p>Careers</p>
+  </div>
+  <div>
+    <h4>Careers</h4>
+    <p>Web Developer</p>
+    <p>Data Scientist</p>
+  </div>
+  <div>
+    <h4>Subjects</h4>
+    <p>AI</p>
+    <p>Cloud</p>
+  </div>
+  <div>
+    <h4>Legal</h4>
+    <p>Privacy Policy</p>
+    <p>Terms</p>
+  </div>
+</div>
+
+</body>
+</html>

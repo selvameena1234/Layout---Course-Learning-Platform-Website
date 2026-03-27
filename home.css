@@ -1,0 +1,484 @@
+/* Base Reset & Variables */
+:root {
+    --primary-blue: #1864c0;
+    --primary-green: #2cd46b;
+    --dark-green: #14502d;
+    --text-dark: #222;
+    --text-light: #666;
+    --bg-light: #f8f9fa;
+    --border-color: #e0e0e0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: var(--text-dark);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Header Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+    border-bottom: 1px solid var(--border-color);
+    background: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary-green);
+    margin-right: 30px;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 8px 15px;
+    width: 300px;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    margin-left: 10px;
+    width: 100%;
+}
+
+.nav-links {
+    margin-left: auto;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.auth-buttons {
+    margin-left: 30px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn-login {
+    padding: 8px 20px;
+    border: 1px solid var(--primary-green);
+    background: white;
+    color: var(--primary-green);
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-signup {
+    padding: 8px 20px;
+    background: var(--primary-green);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Hero Section */
+.hero {
+    background-color: var(--primary-blue);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 80px;
+    overflow: hidden;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    max-width: 500px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    max-width: 450px;
+}
+
+.hero-image {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.green-shape {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background-color: var(--primary-green);
+    border-radius: 50%;
+    clip-path: polygon(50% 0, 100% 0, 100% 100%, 50% 100%);
+    z-index: 1;
+}
+
+.hero-image img {
+    position: relative;
+    z-index: 2;
+    max-height: 90%;
+}
+
+/* Career Tracks */
+.career-tracks {
+    padding: 60px 80px;
+    background: var(--bg-light);
+}
+
+.career-tracks h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.career-tracks p {
+    color: var(--text-light);
+    margin-bottom: 40px;
+}
+
+.track-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.track-card {
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.track-img.blue-bg {
+    background-color: var(--primary-blue);
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.track-card h3 {
+    font-size: 16px;
+    margin: 15px 0 10px;
+}
+
+.track-stats {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    font-size: 12px;
+    color: var(--text-light);
+}
+
+.track-stats span {
+    border: 1px solid var(--border-color);
+    padding: 4px 8px;
+    border-radius: 20px;
+}
+
+/* Courses Section */
+.courses {
+    padding: 60px 80px;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.course-card {
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+}
+
+.course-thumb {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.course-info {
+    padding: 20px;
+}
+
+.course-info h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.instructor {
+    font-size: 13px;
+    color: var(--text-light);
+    margin-bottom: 10px;
+}
+
+.rating {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.stars {
+    color: #f4c150;
+}
+
+.reviews {
+    color: var(--text-light);
+}
+
+.price {
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.price del {
+    color: var(--text-light);
+    font-weight: 400;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.badge {
+    background: var(--primary-green);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Search Programs */
+.search-programs {
+    padding: 60px 80px;
+    text-align: center;
+    background: var(--bg-light);
+}
+
+.large-search-bar {
+    max-width: 600px;
+    margin: 30px auto;
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: 30px;
+    padding: 15px 25px;
+    background: white;
+}
+
+.large-search-bar input {
+    border: none;
+    outline: none;
+    margin-left: 15px;
+    width: 100%;
+    font-size: 16px;
+}
+
+.tags {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.tag-label {
+    font-size: 14px;
+    color: var(--text-light);
+}
+
+.tag {
+    background: var(--primary-green);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Benefits Banner */
+.benefits-banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 80px;
+    gap: 50px;
+}
+
+.benefits-text h2 {
+    font-size: 24px;
+    max-width: 500px;
+    line-height: 1.4;
+}
+
+.benefits-img {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+.green-half-circle {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background-color: var(--primary-green);
+    border-radius: 50%;
+    clip-path: polygon(50% 0, 100% 0, 100% 100%, 50% 100%);
+    z-index: 1;
+}
+
+.benefits-img img {
+    position: relative;
+    z-index: 2;
+    max-height: 100%;
+}
+
+/* Testimonials */
+.testimonials {
+    background-color: var(--primary-green);
+    padding: 60px 80px;
+    color: white;
+}
+
+.testimonials h2 {
+    margin-bottom: 40px;
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.test-card {
+    background: white;
+    color: var(--text-dark);
+    padding: 25px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.test-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+}
+
+.avatar.dark-green {
+    background-color: var(--dark-green);
+}
+
+.name {
+    font-weight: 600;
+}
+
+.test-card p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--text-light);
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.course-link {
+    font-size: 13px;
+    color: var(--primary-blue);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Footer */
+.site-footer {
+    background-color: var(--dark-green);
+    color: white;
+    padding: 60px 80px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+}
+
+.footer-col h4 {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.footer-col a {
+    display: block;
+    color: #e0e0e0;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .hero, .career-tracks, .courses, .search-programs, .benefits-banner, .testimonials, .site-footer {
+        padding: 40px;
+    }
+}
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-content h1 {
+        font-size: 32px;
+    }
+    .benefits-banner {
+        flex-direction: column;
+        text-align: center;
+    }
+}
